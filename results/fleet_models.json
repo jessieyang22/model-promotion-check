@@ -1,0 +1,602 @@
+[
+  {
+    "model": "svc_C0.1|uni|train40",
+    "classifier": "svc_C0.1",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6674565560821485,
+    "truth_acc": 0.6718,
+    "fit_seconds": 0.13
+  },
+  {
+    "model": "svc_C0.5|uni|train40",
+    "classifier": "svc_C0.5",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6583728278041074,
+    "truth_acc": 0.6684,
+    "fit_seconds": 0.16
+  },
+  {
+    "model": "svc_C2|uni|train40",
+    "classifier": "svc_C2",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6386255924170616,
+    "truth_acc": 0.6468,
+    "fit_seconds": 0.29
+  },
+  {
+    "model": "cnb_a0.05|uni|train40",
+    "classifier": "cnb_a0.05",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.665086887835703,
+    "truth_acc": 0.6704,
+    "fit_seconds": 0.01
+  },
+  {
+    "model": "cnb_a0.3|uni|train40",
+    "classifier": "cnb_a0.3",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.683649289099526,
+    "truth_acc": 0.6898,
+    "fit_seconds": 0.01
+  },
+  {
+    "model": "cnb_a1|uni|train40",
+    "classifier": "cnb_a1",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6852290679304898,
+    "truth_acc": 0.6922,
+    "fit_seconds": 0.01
+  },
+  {
+    "model": "sgd_a5e-5|uni|train40",
+    "classifier": "sgd_a5e-5",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.631911532385466,
+    "truth_acc": 0.6412,
+    "fit_seconds": 0.27
+  },
+  {
+    "model": "sgd_a2e-4|uni|train40",
+    "classifier": "sgd_a2e-4",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6445497630331753,
+    "truth_acc": 0.6554,
+    "fit_seconds": 0.3
+  },
+  {
+    "model": "ridge_a1|uni|train40",
+    "classifier": "ridge_a1",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6579778830963665,
+    "truth_acc": 0.6726,
+    "fit_seconds": 0.22
+  },
+  {
+    "model": "ridge_a3|uni|train40",
+    "classifier": "ridge_a3",
+    "features": "uni",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6662717219589257,
+    "truth_acc": 0.6744,
+    "fit_seconds": 0.17
+  },
+  {
+    "model": "svc_C0.1|bi|train40",
+    "classifier": "svc_C0.1",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6437598736176935,
+    "truth_acc": 0.6596,
+    "fit_seconds": 0.59
+  },
+  {
+    "model": "svc_C0.5|bi|train40",
+    "classifier": "svc_C0.5",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6516587677725119,
+    "truth_acc": 0.6654,
+    "fit_seconds": 0.54
+  },
+  {
+    "model": "svc_C2|bi|train40",
+    "classifier": "svc_C2",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6370458135860979,
+    "truth_acc": 0.6576,
+    "fit_seconds": 0.98
+  },
+  {
+    "model": "cnb_a0.05|bi|train40",
+    "classifier": "cnb_a0.05",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6749605055292259,
+    "truth_acc": 0.6776,
+    "fit_seconds": 0.04
+  },
+  {
+    "model": "cnb_a0.3|bi|train40",
+    "classifier": "cnb_a0.3",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6824644549763034,
+    "truth_acc": 0.6866,
+    "fit_seconds": 0.04
+  },
+  {
+    "model": "cnb_a1|bi|train40",
+    "classifier": "cnb_a1",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6737756714060031,
+    "truth_acc": 0.68,
+    "fit_seconds": 0.04
+  },
+  {
+    "model": "sgd_a5e-5|bi|train40",
+    "classifier": "sgd_a5e-5",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6307266982622433,
+    "truth_acc": 0.652,
+    "fit_seconds": 0.71
+  },
+  {
+    "model": "sgd_a2e-4|bi|train40",
+    "classifier": "sgd_a2e-4",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6406003159557662,
+    "truth_acc": 0.6592,
+    "fit_seconds": 0.86
+  },
+  {
+    "model": "ridge_a1|bi|train40",
+    "classifier": "ridge_a1",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.656003159557662,
+    "truth_acc": 0.6684,
+    "fit_seconds": 0.59
+  },
+  {
+    "model": "ridge_a3|bi|train40",
+    "classifier": "ridge_a3",
+    "features": "bi",
+    "train_frac": 0.4,
+    "n_train": 4526,
+    "eval_pool_acc": 0.6516587677725119,
+    "truth_acc": 0.6658,
+    "fit_seconds": 0.41
+  },
+  {
+    "model": "svc_C0.1|uni|train70",
+    "classifier": "svc_C0.1",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6856240126382307,
+    "truth_acc": 0.6932,
+    "fit_seconds": 0.24
+  },
+  {
+    "model": "svc_C0.5|uni|train70",
+    "classifier": "svc_C0.5",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6785150078988942,
+    "truth_acc": 0.6942,
+    "fit_seconds": 0.28
+  },
+  {
+    "model": "svc_C2|uni|train70",
+    "classifier": "svc_C2",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6670616113744076,
+    "truth_acc": 0.6778,
+    "fit_seconds": 0.48
+  },
+  {
+    "model": "cnb_a0.05|uni|train70",
+    "classifier": "cnb_a0.05",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6872037914691943,
+    "truth_acc": 0.6936,
+    "fit_seconds": 0.01
+  },
+  {
+    "model": "cnb_a0.3|uni|train70",
+    "classifier": "cnb_a0.3",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6974723538704581,
+    "truth_acc": 0.7096,
+    "fit_seconds": 0.01
+  },
+  {
+    "model": "cnb_a1|uni|train70",
+    "classifier": "cnb_a1",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.7002369668246445,
+    "truth_acc": 0.7088,
+    "fit_seconds": 0.01
+  },
+  {
+    "model": "sgd_a5e-5|uni|train70",
+    "classifier": "sgd_a5e-5",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6635071090047393,
+    "truth_acc": 0.673,
+    "fit_seconds": 0.44
+  },
+  {
+    "model": "sgd_a2e-4|uni|train70",
+    "classifier": "sgd_a2e-4",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6800947867298578,
+    "truth_acc": 0.6916,
+    "fit_seconds": 0.58
+  },
+  {
+    "model": "ridge_a1|uni|train70",
+    "classifier": "ridge_a1",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6824644549763034,
+    "truth_acc": 0.6946,
+    "fit_seconds": 0.49
+  },
+  {
+    "model": "ridge_a3|uni|train70",
+    "classifier": "ridge_a3",
+    "features": "uni",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6875987361769352,
+    "truth_acc": 0.6946,
+    "fit_seconds": 0.28
+  },
+  {
+    "model": "svc_C0.1|bi|train70",
+    "classifier": "svc_C0.1",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6757503949447078,
+    "truth_acc": 0.6842,
+    "fit_seconds": 0.85
+  },
+  {
+    "model": "svc_C0.5|bi|train70",
+    "classifier": "svc_C0.5",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6852290679304898,
+    "truth_acc": 0.6946,
+    "fit_seconds": 1.05
+  },
+  {
+    "model": "svc_C2|bi|train70",
+    "classifier": "svc_C2",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6737756714060031,
+    "truth_acc": 0.69,
+    "fit_seconds": 2.02
+  },
+  {
+    "model": "cnb_a0.05|bi|train70",
+    "classifier": "cnb_a0.05",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6978672985781991,
+    "truth_acc": 0.7066,
+    "fit_seconds": 0.09
+  },
+  {
+    "model": "cnb_a0.3|bi|train70",
+    "classifier": "cnb_a0.3",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6978672985781991,
+    "truth_acc": 0.712,
+    "fit_seconds": 0.08
+  },
+  {
+    "model": "cnb_a1|bi|train70",
+    "classifier": "cnb_a1",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.688783570300158,
+    "truth_acc": 0.7036,
+    "fit_seconds": 0.07
+  },
+  {
+    "model": "sgd_a5e-5|bi|train70",
+    "classifier": "sgd_a5e-5",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6737756714060031,
+    "truth_acc": 0.6902,
+    "fit_seconds": 1.52
+  },
+  {
+    "model": "sgd_a2e-4|bi|train70",
+    "classifier": "sgd_a2e-4",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6828593996840442,
+    "truth_acc": 0.6942,
+    "fit_seconds": 1.68
+  },
+  {
+    "model": "ridge_a1|bi|train70",
+    "classifier": "ridge_a1",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6875987361769352,
+    "truth_acc": 0.6962,
+    "fit_seconds": 1.28
+  },
+  {
+    "model": "ridge_a3|bi|train70",
+    "classifier": "ridge_a3",
+    "features": "bi",
+    "train_frac": 0.7,
+    "n_train": 7920,
+    "eval_pool_acc": 0.6828593996840442,
+    "truth_acc": 0.6892,
+    "fit_seconds": 0.9
+  },
+  {
+    "model": "svc_C0.1|uni|train100",
+    "classifier": "svc_C0.1",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6990521327014217,
+    "truth_acc": 0.7014,
+    "fit_seconds": 0.9
+  },
+  {
+    "model": "svc_C0.5|uni|train100",
+    "classifier": "svc_C0.5",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6923380726698263,
+    "truth_acc": 0.7012,
+    "fit_seconds": 0.94
+  },
+  {
+    "model": "svc_C2|uni|train100",
+    "classifier": "svc_C2",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6808846761453397,
+    "truth_acc": 0.6882,
+    "fit_seconds": 1.09
+  },
+  {
+    "model": "cnb_a0.05|uni|train100",
+    "classifier": "cnb_a0.05",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6954976303317536,
+    "truth_acc": 0.7044,
+    "fit_seconds": 0.04
+  },
+  {
+    "model": "cnb_a0.3|uni|train100",
+    "classifier": "cnb_a0.3",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.7085308056872038,
+    "truth_acc": 0.713,
+    "fit_seconds": 0.03
+  },
+  {
+    "model": "cnb_a1|uni|train100",
+    "classifier": "cnb_a1",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.7085308056872038,
+    "truth_acc": 0.714,
+    "fit_seconds": 0.03
+  },
+  {
+    "model": "sgd_a5e-5|uni|train100",
+    "classifier": "sgd_a5e-5",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6820695102685624,
+    "truth_acc": 0.6896,
+    "fit_seconds": 1.28
+  },
+  {
+    "model": "sgd_a2e-4|uni|train100",
+    "classifier": "sgd_a2e-4",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6943127962085308,
+    "truth_acc": 0.7014,
+    "fit_seconds": 1.53
+  },
+  {
+    "model": "ridge_a1|uni|train100",
+    "classifier": "ridge_a1",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6947077409162717,
+    "truth_acc": 0.7058,
+    "fit_seconds": 1.23
+  },
+  {
+    "model": "ridge_a3|uni|train100",
+    "classifier": "ridge_a3",
+    "features": "uni",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6998420221169036,
+    "truth_acc": 0.7078,
+    "fit_seconds": 0.84
+  },
+  {
+    "model": "svc_C0.1|bi|train100",
+    "classifier": "svc_C0.1",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6915481832543444,
+    "truth_acc": 0.6928,
+    "fit_seconds": 1.77
+  },
+  {
+    "model": "svc_C0.5|bi|train100",
+    "classifier": "svc_C0.5",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.693522906793049,
+    "truth_acc": 0.7032,
+    "fit_seconds": 2.23
+  },
+  {
+    "model": "svc_C2|bi|train100",
+    "classifier": "svc_C2",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6864139020537124,
+    "truth_acc": 0.6986,
+    "fit_seconds": 5.03
+  },
+  {
+    "model": "cnb_a0.05|bi|train100",
+    "classifier": "cnb_a0.05",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.7112954186413902,
+    "truth_acc": 0.7174,
+    "fit_seconds": 0.16
+  },
+  {
+    "model": "cnb_a0.3|bi|train100",
+    "classifier": "cnb_a0.3",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.7176145339652449,
+    "truth_acc": 0.7214,
+    "fit_seconds": 0.14
+  },
+  {
+    "model": "cnb_a1|bi|train100",
+    "classifier": "cnb_a1",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.7061611374407583,
+    "truth_acc": 0.712,
+    "fit_seconds": 0.15
+  },
+  {
+    "model": "sgd_a5e-5|bi|train100",
+    "classifier": "sgd_a5e-5",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6872037914691943,
+    "truth_acc": 0.6998,
+    "fit_seconds": 3.21
+  },
+  {
+    "model": "sgd_a2e-4|bi|train100",
+    "classifier": "sgd_a2e-4",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6939178515007899,
+    "truth_acc": 0.7026,
+    "fit_seconds": 4.42
+  },
+  {
+    "model": "ridge_a1|bi|train100",
+    "classifier": "ridge_a1",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6943127962085308,
+    "truth_acc": 0.704,
+    "fit_seconds": 3.82
+  },
+  {
+    "model": "ridge_a3|bi|train100",
+    "classifier": "ridge_a3",
+    "features": "bi",
+    "train_frac": 1.0,
+    "n_train": 11314,
+    "eval_pool_acc": 0.6939178515007899,
+    "truth_acc": 0.6978,
+    "fit_seconds": 2.08
+  }
+]

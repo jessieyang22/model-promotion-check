@@ -1,0 +1,16 @@
+{
+  "n": 200,
+  "incumbent_acc": 0.655,
+  "candidate_acc": 0.66,
+  "delta_pts": 0.5,
+  "candidate_only_right": 7,
+  "incumbent_only_right": 6,
+  "p_value_one_sided": 0.5,
+  "naive_says_promote": true,
+  "gate_says_promote": false,
+  "incumbent_model": "sgd_a2e-4|bi|train100",
+  "candidate_model": "sgd_a2e-4|uni|train70",
+  "incumbent_truth_acc": 0.7026,
+  "candidate_truth_acc": 0.6916,
+  "truth_delta_pts": -1.1
+}

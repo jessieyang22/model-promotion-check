@@ -1,0 +1,114 @@
+{
+  "fleet_size": 60,
+  "truth_set_size": 5000,
+  "eval_pool_size": 2532,
+  "truth_acc_min": 0.6412,
+  "truth_acc_max": 0.7214,
+  "best_model": "cnb_a0.3|bi|train100",
+  "worse_threshold_pts": -0.5,
+  "better_threshold_pts": 1.0,
+  "seed": 20261215,
+  "single_decisions": [
+    {
+      "n": 100,
+      "trials": 20000,
+      "pairs_clearly_worse": 8438,
+      "pairs_clearly_better": 6924,
+      "naive_false_promotion_rate": 0.1923,
+      "naive_catch_rate": 0.7643,
+      "naive_share_of_promotions_clearly_worse": 0.1786,
+      "margin1pt_false_promotion_rate": 0.1923,
+      "margin1pt_catch_rate": 0.7643,
+      "margin1pt_share_of_promotions_clearly_worse": 0.1786,
+      "paired_gate_false_promotion_rate": 0.0055,
+      "paired_gate_catch_rate": 0.169,
+      "paired_gate_share_of_promotions_clearly_worse": 0.0344
+    },
+    {
+      "n": 200,
+      "trials": 20000,
+      "pairs_clearly_worse": 8479,
+      "pairs_clearly_better": 6931,
+      "naive_false_promotion_rate": 0.1521,
+      "naive_catch_rate": 0.8397,
+      "naive_share_of_promotions_clearly_worse": 0.1368,
+      "margin1pt_false_promotion_rate": 0.1078,
+      "margin1pt_catch_rate": 0.7869,
+      "margin1pt_share_of_promotions_clearly_worse": 0.1114,
+      "paired_gate_false_promotion_rate": 0.0045,
+      "paired_gate_catch_rate": 0.2979,
+      "paired_gate_share_of_promotions_clearly_worse": 0.0164
+    },
+    {
+      "n": 500,
+      "trials": 20000,
+      "pairs_clearly_worse": 8524,
+      "pairs_clearly_better": 6971,
+      "naive_false_promotion_rate": 0.0933,
+      "naive_catch_rate": 0.9276,
+      "naive_share_of_promotions_clearly_worse": 0.0823,
+      "margin1pt_false_promotion_rate": 0.0365,
+      "margin1pt_catch_rate": 0.8448,
+      "margin1pt_share_of_promotions_clearly_worse": 0.0409,
+      "paired_gate_false_promotion_rate": 0.0025,
+      "paired_gate_catch_rate": 0.5474,
+      "paired_gate_share_of_promotions_clearly_worse": 0.0051
+    },
+    {
+      "n": 1000,
+      "trials": 20000,
+      "pairs_clearly_worse": 8374,
+      "pairs_clearly_better": 6926,
+      "naive_false_promotion_rate": 0.0531,
+      "naive_catch_rate": 0.9692,
+      "naive_share_of_promotions_clearly_worse": 0.0451,
+      "margin1pt_false_promotion_rate": 0.0082,
+      "margin1pt_catch_rate": 0.8784,
+      "margin1pt_share_of_promotions_clearly_worse": 0.0095,
+      "paired_gate_false_promotion_rate": 0.001,
+      "paired_gate_catch_rate": 0.7267,
+      "paired_gate_share_of_promotions_clearly_worse": 0.0015
+    },
+    {
+      "n": 2532,
+      "trials": 20000,
+      "pairs_clearly_worse": 8605,
+      "pairs_clearly_better": 6937,
+      "naive_false_promotion_rate": 0.0158,
+      "naive_catch_rate": 0.9931,
+      "naive_share_of_promotions_clearly_worse": 0.0139,
+      "margin1pt_false_promotion_rate": 0.0,
+      "margin1pt_catch_rate": 0.9236,
+      "margin1pt_share_of_promotions_clearly_worse": 0.0,
+      "paired_gate_false_promotion_rate": 0.0,
+      "paired_gate_catch_rate": 0.8984,
+      "paired_gate_share_of_promotions_clearly_worse": 0.0
+    }
+  ],
+  "retrain_loop": {
+    "runs": 2000,
+    "rounds": 30,
+    "eval_n": 200,
+    "naive_fixed_set": {
+      "mean_true_gain_pts": 2.05,
+      "mean_reported_minus_true_pts": 1.29,
+      "mean_promotions": 2.35,
+      "share_promotions_clearly_worse": 0.1901,
+      "share_runs_ending_clearly_below_start": 0.089
+    },
+    "naive_fresh_set": {
+      "mean_true_gain_pts": 1.76,
+      "mean_reported_minus_true_pts": 0.02,
+      "mean_promotions": 7.79,
+      "share_promotions_clearly_worse": 0.3357,
+      "share_runs_ending_clearly_below_start": 0.1485
+    },
+    "gate_fixed_set": {
+      "mean_true_gain_pts": 1.38,
+      "mean_reported_minus_true_pts": 0.4,
+      "mean_promotions": 0.51,
+      "share_promotions_clearly_worse": 0.0305,
+      "share_runs_ending_clearly_below_start": 0.014
+    }
+  }
+}
